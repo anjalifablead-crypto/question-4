@@ -235,6 +235,8 @@
                                 $(this).next('.text-danger').remove();
                             });
 
+
+                            
                         } else {
                             alert('Something went wrong!');
                         }
